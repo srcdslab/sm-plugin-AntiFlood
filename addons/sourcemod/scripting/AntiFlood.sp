@@ -14,7 +14,7 @@ public Plugin myinfo =
 	name = "AntiFlood",
 	author = "BotoX, maxime1907",
 	description = "Kicks anyone that floods the server with commands",
-	version = "1.1.2",
+	version = "1.1.3",
 	url = ""
 };
 
